@@ -21,4 +21,4 @@ The pinned repos below are usually the best place to start (maybe i dont update 
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Daksh-Saksena\&layout=compact\&hide_border=true)
 
-**Ongoing project count: i lost count 
+Ongoing project count: i lost count 
