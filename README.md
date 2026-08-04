@@ -1,10 +1,9 @@
 
 # Hi! Im Daksh 
 
-Grade 10 student interested in software stuffz, too complex engineering , a tiny bit ofresearch and a lot of building cool stuff.
+Grade 10 student interested in Building cool stuff!
 
-## Addicted to startup stuff b4 it became cool. Please send money i used *AI*
-Hack Clubber!!!!!!!!!!.
+Hack Clubber!
 
 ## Languages & Tools
 
@@ -18,8 +17,8 @@ Hack Clubber!!!!!!!!!!.
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square\&logo=arduino\&logoColor=white)
 ![Raspberry%20Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square\&logo=raspberry-pi\&logoColor=white)
 
-The pinned repos below are usually the best place to start (maybe i dont update my readme tbh).
+The pinned repos below are usually the best place to start (maybe i dont update my readme).
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Daksh-Saksena\&layout=compact\&hide_border=true)
 
-**Ongoing project count:** ~~15+~~ i lost count *(starting them faster than I can finish them)*
+**Ongoing project count: i lost count 
